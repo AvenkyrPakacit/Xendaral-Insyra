@@ -1,0 +1,26 @@
+inorganic_xendaral_insyra_main_stone_other
+AllStone 1/1
+-LargeCluster:1/1
+Igneous Extrusive 6/6
+-LargeCluster:1/1
+-SmallCluster:4/4
+-Veins:1/1
+Igneous Intrusive 1/1
+-LargeCluster:1/1
+Metamorphic 5/5
+-LargeCluster:2/2
+-SmallCluster:2/2
+-Veins:1/1
+Sedimentary 8/8
+-LargeCluster:4/4
+-SmallCluster:2/2
+-Veins:2/2
+Specific 33/33
+-LargeCluster:7/7
+--Clay:1/1
+-SmallCluster:18/18
+--Clay:1/1
+-Single:4/4
+-Veins:4/4
+Total:54
+[OBJECT:INORGANIC]

@@ -1,0 +1,99 @@
+inorganic_xendaral_insyra_main_ore
+All Alluvial
+-SmallCluster
+--3/3
+All Igneous
+-SmallCluster
+--1/1
+-Veins
+--1/1
+All Igneous Extrusive
+-SmallCluster
+--0/1
+-Veins
+--0/3
+All Igneous Intrusive
+-SmallCluster
+--1/1
+All Metamorphic
+-SmallCluster
+--2/2
+-Veins
+--0/0
+All Sedimentary
+-LargeCluster
+--1/1
+-Veins
+--0/2
+Special
+-1/1
+Specific
+-SmallCluster
+--3/3
+-Veins
+--11/11
+[OBJECT:INORGANIC]
+
+-All Alluvial
+
+
+
+--SmallCluster
+
+
+
+-All Igneous
+
+
+
+-SmallCluster
+
+
+
+-Veins
+
+
+
+-All Igneous Extrusive
+--SmallCluster
+
+
+
+--Veins
+
+
+
+-All Igneous Intrusive
+
+--SmallCluster
+
+
+
+-All Metamorphic
+--SmallCluster
+
+
+
+--Veins
+
+
+
+--LargeCluster
+
+
+
+--Veins
+
+
+
+-Special
+
+
+
+-Specific
+
+--SmallCluster
+
+
+
+--Veins

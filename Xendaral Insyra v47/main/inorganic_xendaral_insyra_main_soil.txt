@@ -1,0 +1,10 @@
+inorganic_xendaral_insyra_main_soil
+8/8 TopSoil
+-Aquifier
+3/3 OceanFloor
+-Aquifier
+5/5 Sand
+-Aquifier
+5/5 Clay
+-Clay
+[OBJECT:INORGANIC]

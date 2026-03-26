@@ -1,0 +1,28 @@
+creature_xi_extyrian_spawn
+5/5-Difficulty 1
+5/5-Difficulty 2
+5/5-Difficulty 3
+5/5-Difficulty 4
+5/5-Difficulty 5
+5/5-Difficulty 6
+5/5-Difficulty 7
+5/5-Difficulty 8
+5/5-Difficulty 9
+5/5-Difficulty 10
+5/5-Difficulty 11
+5/5-Difficulty 12
+5/5-Difficulty 13
+5/5-Difficulty 14
+5/5-Difficulty 15
+5/5-Difficulty 16
+5/5-Difficulty 17
+5/5-Difficulty 18
+5/5-Difficulty 19
+5/5-Difficulty 20
+5/5-Difficulty 21
+5/5-Difficulty 22
+5/5-Difficulty 23
+5/5-Difficulty 24
+5/5-Difficulty 25
+5/5-Difficulty 26
+[OBJECT:CREATURE]

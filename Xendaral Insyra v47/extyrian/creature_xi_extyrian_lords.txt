@@ -1,0 +1,27 @@
+creature_xi_extyrian_lords
+1/1-Difficulty 1
+1/1-Difficulty 2
+1/1-Difficulty 3
+1/1-Difficulty 4
+1/1-Difficulty 5
+1/1-Difficulty 6
+1/1-Difficulty 7
+1/1-Difficulty 8
+1/1-Difficulty 9
+1/1-Difficulty 10
+1/1-Difficulty 11
+1/1-Difficulty 12
+1/1-Difficulty 13
+1/1-Difficulty 14
+1/1-Difficulty 15
+1/1-Difficulty 16
+1/1-Difficulty 17
+1/1-Difficulty 18
+1/1-Difficulty 19
+1/1-Difficulty 20
+1/1-Difficulty 21
+1/1-Difficulty 22
+1/1-Difficulty 23
+1/1-Difficulty 24
+1/1-Difficulty 25
+[OBJECT:CREATURE]
